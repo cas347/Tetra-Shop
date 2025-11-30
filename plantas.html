@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plantas marinas</title>
+  <link rel="stylesheet" href="Css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="brand"><a href="index.html">Tetra Shop</a></h1>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Inicio</a>
+        <a href="especies.html">Especies</a>
+        <a href="equipo.html">Equipo</a>
+        <a href="alimento.html">Alimento</a>
+        <a href="plantas.html">Plantas</a>
+        <a href="perfil.html">Nosotros</a>
+        <a href="carrito.html" class="cart-link">Carrito <span id="cartCount">0</span></a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Plantas</h2>
+    <div class="product-grid">
+      <article class="product">
+        <img src="imagenes/plantas/lenteja de agua.jpg" alt="Lenteja de agua" />
+        <h4>Lenteja de agua</h4>
+        <p class="price">$5</p>
+        <p class="desc">Planta flotante de rápido crecimiento.</p>
+        <button class="btn add-to-cart" data-id="lenteja" data-name="Lenteja de agua" data-price="5">Agregar al carrito</button>
+      </article>
+
+      <article class="product">
+        <img src="imagenes/plantas/espada amazonica.jpg" alt="Espada amazónica" />
+        <h4>Espada amazónica</h4>
+        <p class="price">$40</p>
+        <p class="desc">Planta de fondo ideal para acuarios medianos-grandes.</p>
+        <button class="btn add-to-cart" data-id="espada" data-name="Espada amazónica" data-price="40">Agregar al carrito</button>
+      </article>
+
+      <article class="product">
+        <img src="imagenes/plantas/anubia.jpg" alt="Anubias" />
+        <h4>Anubias</h4>
+        <p class="price">$70</p>
+        <p class="desc">Planta resistente, se adhiere a rocas y troncos.</p>
+        <button class="btn add-to-cart" data-id="anubias" data-name="Anubias" data-price="70">Agregar al carrito</button>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>&copy; Tetra Shop by Adrian GL</p></div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

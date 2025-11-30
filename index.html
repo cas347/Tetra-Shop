@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tetra Shop</title>
+  <link rel="stylesheet" href="Css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="brand"><a href="index.html">Tetra Shop</a></h1>
+
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Inicio</a>
+        <a href="especies.html">Especies</a>
+        <a href="equipo.html">Equipo</a>
+        <a href="alimento.html">Alimento</a>
+        <a href="plantas.html">Plantas</a>
+        <a href="perfil.html">Acerca de...</a>
+        <a href="carrito.html" class="cart-link">Carrito <span id="cartCount">0</span></a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" style="background-image: url('imagenes/tetra neon1.jpg')">
+      <div class="hero-inner">
+        <h2>Bienvenido a Tetra Shop</h2>
+        <p>No solo es una pecera, es un sentimiento.</p>
+      </div>
+    </section>
+
+
+    <!-- Featured categories -->
+    <section class="grid-wrap container">
+      <h3 class="section-title">Explora por sección</h3>
+      <div class="cards-grid">
+        <a class="card" href="especies.html">
+          <img src="imagenes/especies.jpg" alt="Especies" />
+          <h4>Especies</h4>
+          <p>Betta, Carpas, Koi, Tetra, Cíclidos, Goldfish, Coridoras, Monjas.</p>
+        </a>
+
+        <a class="card" href="equipo.html">
+          <img src="imagenes/equipo.jpg" alt="Equipo" />
+          <h4>Equipo</h4>
+          <p>Filtros, peceras, material filtrante, luces.</p>
+        </a>
+
+        <a class="card" href="alimento.html">
+          <img src="imagenes/alimento.jpg" alt="Alimento" />
+          <h4>Alimento</h4>
+          <p>Alimento vivo y en hojuelas para todas las especies.</p>
+        </a>
+
+        <a class="card" href="plantas.html">
+          <img src="imagenes/plantas.jpg" alt="Plantas" />
+          <h4>Plantas marinas</h4>
+          <p>Lenteja de agua, Espada amazónica, Anubias y más.</p>
+        </a>
+
+        <a class="card" href="carrito.html">
+          <img src="imagenes/carrito.jpg" alt="Carrito" />
+          <h4>Carrito</h4>
+          <p>Ver y editar los peces que agregaste.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="container">
+      <h3 class="section-title">Populares</h3>
+      <div class="product-grid">
+        <!-- Productos populares -->
+          
+        <article class="product">
+          <img src="imagenes/bettas/betta1.jpg" alt="Betta Tradicional">
+          <h4>Betta Tradicional</h4>
+          <p class="price">$45</p>
+          <p class="desc">Pez colorido, ideal para peceras pequeñas. Territorial.</p>
+          <button class="btn add-to-cart" data-id="betta-trad" data-name="Betta Tradicional" data-price="45">Agregar al carrito</button>
+        </article>
+
+        <article class="product">
+          <img src="imagenes/koi.jpg" alt="Koi">
+          <h4>Koi</h4>
+          <p class="price">$80</p>
+          <p class="desc">Carpa ornamental, ideal para estanques.</p>
+          <button class="btn add-to-cart" data-id="koi-std" data-name="Koi" data-price="80">Agregar al carrito</button>
+        </article>
+
+        <article class="product">
+          <img src="imagenes/tetra.jpg" alt="Tetra">
+          <h4>Tetra</h4>
+          <p class="price">$40</p>
+          <p class="desc">Peces de cardumen, tranquilos y coloridos.</p>
+          <button class="btn add-to-cart" data-id="tetra-std" data-name="Tetra" data-price="10">Agregar al carrito</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Tetra Shop by Adrian GL</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
